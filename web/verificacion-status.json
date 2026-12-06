@@ -1,17 +1,19 @@
 {
- "checkedAt": "2026-12-05T12:43:00Z",
- "hasta": "2026-12-04",
+ "checkedAt": "2026-12-06T12:43:07Z",
+ "hasta": "2026-12-05",
  "verificados": [
   {
    "red": "METAR",
-   "dia": "2026-12-04"
-  },
-  {
-   "red": "IDEAM",
-   "dia": "2026-12-03"
+   "dia": "2026-12-05"
   }
  ],
- "fallidos": [],
+ "fallidos": [
+  {
+   "red": "IDEAM",
+   "dia": "2026-12-04",
+   "error": "IncompleteRead: IncompleteRead(74106 bytes read)"
+  }
+ ],
  "aplazados": [],
  "llamadas_open_meteo": 1219,
  "dias_ventana": {
