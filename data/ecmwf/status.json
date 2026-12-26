@@ -1,0 +1,7 @@
+{
+ "checkedAt": "2026-12-26T13:07:53.356938Z",
+ "result": "error",
+ "run": null,
+ "latestRun": "2026-12-26T00:00:00Z",
+ "message": "RemoteDisconnected: Remote end closed connection without response"
+}
