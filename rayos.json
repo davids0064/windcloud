@@ -1,0 +1,1 @@
+{"schema":1,"source":"NOAA GOES-19 GLM (NOAA Open Data en AWS), dominio público","generatedAt":"2026-12-26T15:34:38.874683Z","hasta":"2026-12-26T15:34:26.936941Z","minutos":15,"archivos":44,"fallidos":0,"campos":["lat","lon","edad_s","energia_fJ"],"rayos":[[0.508,-68.14,866,184.3],[0.6,-68.157,846,71.3],[-4.36,-75.34,606,12.3],[0.504,-68.138,346,116.3],[0.608,-68.248,286,9.3]]}
