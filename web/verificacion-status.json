@@ -1,21 +1,23 @@
 {
- "checkedAt": "2026-12-28T12:33:17Z",
- "hasta": "2026-12-27",
- "verificados": [
+ "checkedAt": "2026-12-29T11:36:25Z",
+ "hasta": "2026-12-28",
+ "verificados": [],
+ "fallidos": [
   {
    "red": "METAR",
-   "dia": "2026-12-27"
+   "dia": "2026-12-28",
+   "error": "RuntimeError: Falló tras reintentos (HTTP 502): https://previous-runs-api.open-meteo.com/v1/forecast?latitude=-4.254,-0.461,0.092,0.979,0.809,4.455,0.505,7.127,4.706,10.883&longitude=-69.939,-76.988,-76.869,-79.627,-77.708,-75.766,-76.501,-73.185,-74.151,-74.78&elevation=79,256,293,10,2936,1214,251,1187,2547,23&hourly=temperature_2m_previous_day1,temperature_2m_previous_day2,wind_speed_10m_previous_day1,wind_speed_10m_previous_day2,precipitation_previous_day1,precipitation_previous_day2&models=ecmwf_ifs,ecmwf_aifs025_single,gfs_seamless,icon_seamless,gem_seamless,jma_seamless,meteofrance_seamless,ukmo_seamless&start_date=2026-12-28&end_date=2026-12-28&timezone=GMT"
   },
   {
    "red": "IDEAM",
-   "dia": "2026-12-26"
+   "dia": "2026-12-27",
+   "error": "IncompleteRead: IncompleteRead(32771 bytes read)"
   }
  ],
- "fallidos": [],
  "aplazados": [],
  "llamadas_open_meteo": 1219,
  "dias_ventana": {
-  "7": 7,
-  "30": 30
+  "7": 6,
+  "30": 29
  }
 }
