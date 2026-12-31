@@ -1,27 +1,19 @@
 {
- "checkedAt": "2026-12-30T11:26:15Z",
- "hasta": "2026-12-29",
+ "checkedAt": "2026-12-31T11:33:56Z",
+ "hasta": "2026-12-30",
  "verificados": [
   {
    "red": "METAR",
+   "dia": "2026-12-30"
+  },
+  {
+   "red": "IDEAM",
    "dia": "2026-12-29"
-  },
-  {
-   "red": "METAR",
-   "dia": "2026-12-28"
-  },
-  {
-   "red": "IDEAM",
-   "dia": "2026-12-28"
-  },
-  {
-   "red": "IDEAM",
-   "dia": "2026-12-27"
   }
  ],
  "fallidos": [],
  "aplazados": [],
- "llamadas_open_meteo": 2438,
+ "llamadas_open_meteo": 1219,
  "dias_ventana": {
   "7": 7,
   "30": 30
